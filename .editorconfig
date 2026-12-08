@@ -1,0 +1,37 @@
+[*.cs]
+
+dotnet_naming_symbols.parameters_symbols.applicable_kinds = parameter
+dotnet_naming_symbols.locals_symbols.applicable_kinds = local
+dotnet_naming_symbols.properties_symbols.applicable_kinds = property
+dotnet_naming_symbols.constants_symbols.applicable_kinds = field
+dotnet_naming_symbols.constants_symbols.required_modifiers = const
+
+dotnet_naming_style.p_prefix_style.required_prefix = p
+dotnet_naming_style.p_prefix_style.capitalization = pascal_case 
+
+dotnet_naming_style.l_prefix_style.required_prefix = l
+dotnet_naming_style.l_prefix_style.capitalization = pascal_case
+
+dotnet_naming_style.pascal_case_style.capitalization = pascal_case
+
+dotnet_naming_style.upper_snake_case_style.capitalization = all_upper
+
+dotnet_naming_rule.parameters_must_start_with_p.symbols = parameters_symbols
+dotnet_naming_rule.parameters_must_start_with_p.style = p_prefix_style
+dotnet_naming_rule.parameters_must_start_with_p.severity = warning
+
+dotnet_naming_rule.locals_must_start_with_l.symbols = locals_symbols
+dotnet_naming_rule.locals_must_start_with_l.style = l_prefix_style
+dotnet_naming_rule.locals_must_start_with_l.severity = warning
+
+dotnet_naming_rule.properties_must_be_pascal_case.symbols = properties_symbols
+dotnet_naming_rule.properties_must_be_pascal_case.style = pascal_case_style
+dotnet_naming_rule.properties_must_be_pascal_case.severity = warning
+
+dotnet_naming_rule.constants_must_be_upper_snake_case.symbols = constants_symbols
+dotnet_naming_rule.constants_must_be_upper_snake_case.style = upper_snake_case_style
+dotnet_naming_rule.constants_must_be_upper_snake_case.severity = warning
+
+csharp_style_var_for_built_in_types = false:warning
+csharp_style_var_when_type_is_apparent = false:warning
+csharp_style_var_elsewhere = false:warning

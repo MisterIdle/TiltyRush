@@ -1,0 +1,289 @@
+{
+    "texts": [
+        {
+            "key": "StartPrompt",
+            "fr": "TAP POUR COMMENCER",
+            "en": "TAP TO START"
+        },
+        {
+            "key": "SettingsTitle",
+            "fr": "PARAMÈTRES",
+            "en": "SETTINGS"
+        },
+        {
+            "key": "Music",
+            "fr": "MUSIQUE",
+            "en": "MUSIC"
+        },
+        {
+            "key": "Sfx",
+            "fr": "EFFETS",
+            "en": "SOUNDS"
+        },
+        {
+            "key": "Lang",
+            "fr": "LANGUE",
+            "en": "LANGUAGE"
+        },
+        {
+            "key": "QuitGame",
+            "fr": "QUITTER",
+            "en": "QUIT"
+        },
+        {
+            "key": "LevelClear",
+            "fr": "NIVEAU RÉUSSI !",
+            "en": "LEVEL CLEAR!"
+        },
+        {
+            "key": "TooBad",
+            "fr": "DOMMAGE !",
+            "en": "TOO BAD!"
+        },
+        {
+            "key": "TapContinue",
+            "fr": "TAP POUR CONTINUER",
+            "en": "TAP TO CONTINUE"
+        },
+        {
+            "key": "TapRetry",
+            "fr": "TAP POUR REJOUER",
+            "en": "TAP TO RETRY"
+        },
+        {
+            "key": "TapToPlay",
+            "fr": "JOUER",
+            "en": "PLAY"
+        },
+        {
+            "key": "ResetAudio",
+            "fr": "RESET AUDIO",
+            "en": "RESET SOUND"
+        },
+        {
+            "key": "ResetLevels",
+            "fr": "RESET NIVEAUX",
+            "en": "RESET LEVELS"
+        },
+        {
+            "key": "ConfirmReset",
+            "fr": "CONFIRMER ?",
+            "en": "ARE YOU SURE?"
+        },
+        {
+            "key": "ResetDone",
+            "fr": "RÉINITIALISÉ !",
+            "en": "DONE!"
+        },
+        {
+            "key": "Credits",
+            "fr": "CRÉDITS",
+            "en": "CREDITS"
+        },
+        {
+            "key": "CreditsRefsTitle",
+            "fr": "CRÉÉ AVEC",
+            "en": "MADE WITH"
+        },
+        {
+            "key": "CreditsRefsBody",
+            "fr": "\nMusique - Starlight, Starbright (Tsorthan Grove, CC0)\nEffets sonores - Kenney\nIcônes - Kenney\nAnimations - DOTween\nMoteur - Unity\nInspiré de - Rush (Two Tribes)",
+            "en": "\nMusic - Starlight, Starbright (Tsorthan Grove, CC0)\nSound Effects - Kenney\nIcons - Kenney\nAnimations - DOTween\nEngine - Unity\nInspired by - Rush (Two Tribes)"
+        },
+        {
+            "key": "Back",
+            "fr": "RETOUR",
+            "en": "BACK"
+        },
+        {
+            "key": "TutoBadgePlace",
+            "fr": "À POSER",
+            "en": "PLACE"
+        },
+        {
+            "key": "TutoBadgeExplain",
+            "fr": "EXPLICATION",
+            "en": "HOW IT WORKS"
+        },
+        {
+            "key": "TutoBadgeReady",
+            "fr": "PRÊT !",
+            "en": "READY!"
+        },
+        {
+            "key": "TutoActionHint",
+            "fr": "TOUCHE LE CARRÉ JAUNE",
+            "en": "TAP THE YELLOW SQUARE"
+        },
+        {
+            "key": "TutoWallExplainTitle",
+            "fr": "LES MURS",
+            "en": "WALLS & TURNS"
+        },
+        {
+            "key": "TutoWallExplainBody",
+            "fr": "Un cube avance toujours <b>tout droit</b>.\nDès qu'il tape un <b>mur</b>, il tourne forcément <b>vers sa droite</b> (90°).\n\n<color=#FFD54F>S'il est encore bloqué, il continue de tourner à droite.</color>",
+            "en": "A cube always rolls <b>straight ahead</b>.\nWhenever it hits a <b>wall</b>, it always turns <b>to its right</b> (90°).\n\n<color=#FFD54F>If still blocked, it keeps turning right.</color>"
+        },
+        {
+            "key": "TutoArrowPlaceTitle",
+            "fr": "FLÈCHE BLEUE",
+            "en": "BLUE ARROW"
+        },
+        {
+            "key": "TutoArrowPlaceBody",
+            "fr": "Après le mur, le cube roule tout droit.\nPose la flèche sur le <color=#FFD54F><b>carré jaune</b></color> pour le faire tourner.\n\n<i>Astuce : touche une tuile posée pour la reprendre.</i>",
+            "en": "After the wall, the cube rolls straight.\nPlace the Arrow on the <color=#FFD54F><b>yellow square</b></color> to redirect it.\n\n<i>Tip: tap any placed tile to pick it back up.</i>"
+        },
+        {
+            "key": "TutoArrowExplainTitle",
+            "fr": "COMMENT ELLE AGIT",
+            "en": "HOW IT WORKS"
+        },
+        {
+            "key": "TutoArrowExplainBody",
+            "fr": "Dès qu'un cube arrive dessus, il <b>change de direction</b> et continue tout droit dans le sens de la flèche.\n\nIdéal pour tourner à gauche ou en plein chemin !",
+            "en": "As soon as a cube rolls onto it, it <b>changes direction</b> and keeps rolling the way the arrow points.\n\nGreat for turning left or steering in open space!"
+        },
+        {
+            "key": "TutoStopPlaceTitle",
+            "fr": "STOP ROUGE",
+            "en": "RED STOP"
+        },
+        {
+            "key": "TutoStopPlaceBody",
+            "fr": "Pose le Stop sur le <color=#FFD54F><b>carré jaune</b></color> pour réguler le passage des cubes.",
+            "en": "Place the Stop tile on the <color=#FFD54F><b>yellow square</b></color> to pace the cubes."
+        },
+        {
+            "key": "TutoStopExplainTitle",
+            "fr": "COMMENT IL AGIT",
+            "en": "HOW IT WORKS"
+        },
+        {
+            "key": "TutoStopExplainBody",
+            "fr": "Le cube s'immobilise <b>3 temps</b> sur la case, puis repart dans la <b>même direction</b>.\n\nTrès utile pour décaler deux cubes et éviter une collision !",
+            "en": "Holds the cube in place for <b>3 beats</b>, then lets it continue in the <b>same direction</b>.\n\nEssential for spacing cubes and avoiding collisions!"
+        },
+        {
+            "key": "TutoConveyorPlaceTitle",
+            "fr": "TAPIS ORANGE",
+            "en": "ORANGE CONVEYOR"
+        },
+        {
+            "key": "TutoConveyorPlaceBody",
+            "fr": "Pose le Tapis sur le <color=#FFD54F><b>carré jaune</b></color> pour pousser le cube jusqu'au téléporteur.",
+            "en": "Place the Conveyor on the <color=#FFD54F><b>yellow square</b></color> to slide the cube onto the teleporter."
+        },
+        {
+            "key": "TutoConveyorExplainTitle",
+            "fr": "COMMENT IL AGIT",
+            "en": "HOW IT WORKS"
+        },
+        {
+            "key": "TutoConveyorExplainBody",
+            "fr": "Il fait <b>glisser</b> le cube d'une case dans son sens, <b>sans changer</b> vers où il regarde.\n\nAttention : glisser droit dans un mur détruit le cube !",
+            "en": "<b>Slides</b> the cube 1 tile in its direction <b>without changing</b> which way it faces.\n\nCareful: sliding straight into a wall destroys the cube!"
+        },
+        {
+            "key": "TutoTeleporterExplainTitle",
+            "fr": "TÉLÉPORTEUR",
+            "en": "TELEPORTER"
+        },
+        {
+            "key": "TutoTeleporterExplainBody",
+            "fr": "Envoie le cube vers l'autre téléporteur de la <b>même couleur</b>.\n\nLe cube ressort en gardant exactement la <b>même direction</b> qu'à l'entrée.",
+            "en": "Warps the cube to the other teleporter of the <b>same color</b>.\n\nThe cube exits facing the exact <b>same direction</b> it entered with."
+        },
+        {
+            "key": "TutoFractionatorPlaceTitle",
+            "fr": "SÉPARATEUR VERT",
+            "en": "GREEN SPLITTER"
+        },
+        {
+            "key": "TutoFractionatorPlaceBody",
+            "fr": "Pose le Séparateur sur le <color=#FFD54F><b>carré jaune</b></color> pour alimenter les deux cibles rouges.",
+            "en": "Place the Splitter on the <color=#FFD54F><b>yellow square</b></color> to feed both red targets."
+        },
+        {
+            "key": "TutoFractionatorExplainTitle",
+            "fr": "COMMENT IL AGIT",
+            "en": "HOW IT WORKS"
+        },
+        {
+            "key": "TutoFractionatorExplainBody",
+            "fr": "Il fait tourner les cubes <b>en alternance</b> :\nle <b>1er</b> part à droite, le <b>2e</b> part à gauche, et ainsi de suite !",
+            "en": "Splits cubes <b>alternately</b>:\nthe <b>1st</b> turns right, the <b>2nd</b> turns left, and so on!"
+        },
+        {
+            "key": "TutoSpeedTitle",
+            "fr": "VITESSE DE JEU",
+            "en": "GAME SPEED"
+        },
+        {
+            "key": "TutoSpeedBody",
+            "fr": "Une fois lancé, utilise le <b>slider de vitesse</b> pour <b>augmenter</b> ou <b>diminuer</b> la vitesse des cubes à tout moment !",
+            "en": "Once launched, use the <b>speed slider</b> to <b>increase</b> or <b>decrease</b> the cube speed at any time!"
+        },
+        {
+            "key": "TutoReadyTitle",
+            "fr": "C'EST PARTI !",
+            "en": "ALL SET!"
+        },
+        {
+            "key": "TutoReadyBody",
+            "fr": "Chaque cube doit rejoindre une <b>cible de sa couleur</b> sans tomber ni se percuter.\n\nAppuie sur le bouton vert <color=#4ADE80><b>PLAY</b></color> en bas à gauche !",
+            "en": "Every cube must reach a <b>matching-color target</b> without falling or colliding.\n\nPress the green <color=#4ADE80><b>PLAY</b></color> button at the bottom-left!"
+        },
+        {
+            "key": "TutoControlsTitle",
+            "fr": "COMMENT JOUER",
+            "en": "HOW TO PLAY"
+        },
+        {
+            "key": "TutoControlsBody",
+            "fr": "• <b>Mur devant</b> : le cube tourne à droite\n• <b>Case blanche</b> : poser une tuile\n• <b>Tuile posée</b> : toucher pour la reprendre\n• <b>Glisser</b> : tourner la caméra\n• <b>Bouton PLAY</b> : lancer les cubes\n• <b>Slider de vitesse</b> : accélérer ou ralentir les cubes",
+            "en": "• <b>Wall ahead</b>: cube always turns right\n• <b>White block</b>: place a tile\n• <b>Placed tile</b>: tap to pick it back up\n• <b>Drag</b>: rotate the camera\n• <b>PLAY button</b>: launch cubes\n• <b>Speed slider</b>: speed up or slow down cubes"
+        },
+        {
+            "key": "TutoNext",
+            "fr": "SUIVANT  >",
+            "en": "NEXT  >"
+        },
+        {
+            "key": "TutoGotIt",
+            "fr": "COMPRIS !",
+            "en": "GOT IT!"
+        }
+    ],
+    "levelNames": [
+        {
+            "levelName": "Tutorial",
+            "fr": "Tutoriel"
+        },
+        {
+            "levelName": "All Over The Place",
+            "fr": "Partout à la fois"
+        },
+        {
+            "levelName": "Back to Back",
+            "fr": "Dos à dos"
+        },
+        {
+            "levelName": "Cascade",
+            "fr": "Cascade"
+        },
+        {
+            "levelName": "One Train Can Hide Another",
+            "fr": "Un train peut en cacher un autre"
+        },
+        {
+            "levelName": "Spectump",
+            "fr": "Spectump"
+        },
+        {
+            "levelName": "Stadium",
+            "fr": "Stade"
+        }
+    ]
+}

@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2250343661905181622
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 205162969501206386}
+  - component: {fileID: 8593269271424765130}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &205162969501206386
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2250343661905181622}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 816.0899, y: 432.3594, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8593269271424765130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2250343661905181622}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1290874a25ee4dc4da3918ae97b858a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  audioMixer: {fileID: 24100000, guid: 1f0c96b466456c5459ec15ac51b22702, type: 2}
+  musicMixer: Music
+  sfxMixer: SFX
+  cubeSpawn: {fileID: 8300000, guid: 0c6c3e683f474ef7bc971d6ab9532b3d, type: 3}
+  cubeStep:
+  - {fileID: 8300000, guid: dffa31aef1794b02ba2da4db582a9c1e, type: 3}
+  - {fileID: 8300000, guid: c4efe72e0716495e94885787e884a943, type: 3}
+  - {fileID: 8300000, guid: f463c4bffcd54c8fac6cf5c95ad8aff5, type: 3}
+  cubeLand: {fileID: 8300000, guid: b0159a8769f148e6b1d263c399f9f589, type: 3}
+  cubeWallBump: {fileID: 8300000, guid: 6f6e1c91008c4b90973b8fc1699b8321, type: 3}
+  cubeSaved: {fileID: 8300000, guid: eed0e9ffc85941dbb336e0a1cbbee4b8, type: 3}
+  cubeFail: {fileID: 8300000, guid: dc288d3cf6cd457b9c5204d87e5e4014, type: 3}
+  cubeTeleport: {fileID: 8300000, guid: 33e8d16c3f2946ee89dcf4a9bc5fcd97, type: 3}
+  cubeTeleportOut: {fileID: 8300000, guid: 77d2c85b4e2a4a668011981667f93e19, type: 3}
+  cubeSplit: {fileID: 8300000, guid: 3304c274f6014c6aa8d9b0c9688e023e, type: 3}
+  cubeFall: {fileID: 8300000, guid: 66e94a0767d24f4b985d12e103d06304, type: 3}
+  cubeCollision: {fileID: 8300000, guid: 0045c1e4182e4713957b101407766851, type: 3}
+  cubeDespawn: {fileID: 8300000, guid: 9d2d44b291c54043a5b14aad86a35843, type: 3}
+  tilePlace: {fileID: 8300000, guid: b3c9e9f803df4fe0a8eb86c744879273, type: 3}
+  tileRemove: {fileID: 8300000, guid: 0f632027a0934bbb81c050bc1d7b251f, type: 3}
+  tileArrow: {fileID: 8300000, guid: c7d5702ff95a457ea25ff9de8b9dfdc4, type: 3}
+  tileConveyor: {fileID: 8300000, guid: 1beec93295974eefada6032190e46554, type: 3}
+  tileStop: {fileID: 8300000, guid: 2292a37fbf524d5982452b78576e3644, type: 3}
+  tileHover: {fileID: 8300000, guid: bc1209cf4df04ec394e1a2ab53bdc936, type: 3}
+  slotSelect: {fileID: 8300000, guid: ea6c0fd0a77247eabd72a726f7d3fdbc, type: 3}
+  solveStart: {fileID: 8300000, guid: 492869cc15034528a2b1bb3115ae3c62, type: 3}
+  solveStop: {fileID: 8300000, guid: 5f7849a5c5d041ab9cfc0a888609401e, type: 3}
+  alertPing: {fileID: 8300000, guid: 8415efff1bef42e893f1fabf3d745a3f, type: 3}
+  gameStart: {fileID: 8300000, guid: 8a877a1ff5a24ce79457da093f6f2761, type: 3}
+  levelSwipe: {fileID: 8300000, guid: 968fad36e44e4a1088901e1096175909, type: 3}
+  levelBounce: {fileID: 8300000, guid: 36eadc21475c492d86bafa784189330a, type: 3}
+  levelEnter: {fileID: 8300000, guid: d2d152ee28134b65bb26077637d84a16, type: 3}
+  levelExit: {fileID: 8300000, guid: 31941ead25fc48fb83b51b0b9e82f8d4, type: 3}
+  levelBoing: {fileID: 8300000, guid: dd2e6c5da10b42d78b230a4e5de5d0be, type: 3}
+  levelBuildTick: {fileID: 8300000, guid: 82f1a93a2005455680301adb2792b354, type: 3}
+  levelUnbuildTick: {fileID: 8300000, guid: 5647c6dc27014a29884c4fd035a89eb2, type: 3}
+  cameraWhoosh: {fileID: 8300000, guid: c21e2db86af44739b6716c09a5bf1ce1, type: 3}
+  levelReset: {fileID: 8300000, guid: 956c18fa3e1b4fc38f14fc93f7932f37, type: 3}
+  levelVictory: {fileID: 8300000, guid: 7abe29d5c0914cda9c8360691d7d0edb, type: 3}
+  levelLose: {fileID: 8300000, guid: 3785f51d683c4657806b5eb430ca0418, type: 3}
+  uiClick: {fileID: 8300000, guid: 82bcb71aeac5491490ba97148ebb3c76, type: 3}
+  uiOpen: {fileID: 8300000, guid: fcd339e8d4f54e9795b48c999bad2027, type: 3}
+  uiClose: {fileID: 8300000, guid: 6426928bdddf4a60b1ee66dd0d24b4ec, type: 3}
+  uiHover: {fileID: 8300000, guid: 64b646fa2c4a480388f44e379dde24d9, type: 3}
+  sliderTick: {fileID: 8300000, guid: 6d01bab2c5934c788870345305a856b6, type: 3}
+  uiError: {fileID: 8300000, guid: 8682853e89a541948ac6c87a35ec38ec, type: 3}
+  uiConfirm: {fileID: 8300000, guid: 7971baac22e74a9e82036c8d2446b5b6, type: 3}
+  uiWarning: {fileID: 8300000, guid: ccb335ca5cd14b8a97451e5be326376f, type: 3}
+  musicTracks:
+  - {fileID: 8300000, guid: 97e0c5fc7225fd34b93c6ddb39c5c489, type: 3}

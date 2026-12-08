@@ -1,0 +1,1789 @@
+{
+    "levelName": "All Over The Place",
+    "levelID": 6,
+    "cameraDistance": 11.5,
+    "blocks": [
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 4
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": 0,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": 0,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": 0,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": 0,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": 0,
+                "z": 4
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": 0,
+                "z": 4
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": 0,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": 0,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -1,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -1,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -1,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -1,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -1,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -1,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 2,
+                "y": -2,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -2,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -2,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -2,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 2,
+                "y": -3,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -2,
+                "y": -3,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 2,
+                "y": -3,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -3,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -3,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -2,
+                "y": -3,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 3,
+                "y": -4,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -3,
+                "y": -4,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 3,
+                "y": -4,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 3,
+                "y": -5,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -3,
+                "y": -4,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -3,
+                "y": -5,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 2,
+                "y": -4,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -2,
+                "y": -4,
+                "z": 9
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -2,
+                "y": -4,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -4,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -4,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -4,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -4,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -4,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -3,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -4,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -4,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -4,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -4,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -4,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -4,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -4,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 2,
+                "y": -4,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 3,
+                "y": -5,
+                "z": 10
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -2,
+                "y": -5,
+                "z": 10
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 2,
+                "y": -5,
+                "z": 10
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -3,
+                "y": -5,
+                "z": 10
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -2,
+                "y": -2,
+                "z": 8
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 2,
+                "y": -2,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -2,
+                "y": -2,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -2,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -2,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -2,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": -1,
+                "y": -2,
+                "z": 4
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -2,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -2,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -2,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 0,
+                "y": -2,
+                "z": 4
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -2,
+                "z": 7
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -2,
+                "z": 6
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -2,
+                "z": 5
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Brick",
+            "gridPosition": {
+                "x": 1,
+                "y": -2,
+                "z": 4
+            },
+            "category": 0,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Spawner",
+            "gridPosition": {
+                "x": 1,
+                "y": 1,
+                "z": 4
+            },
+            "category": 0,
+            "color": 1,
+            "direction": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 4,
+            "tickDelay": 10,
+            "cubeSpawn": 8
+        },
+        {
+            "prefabName": "Spawner",
+            "gridPosition": {
+                "x": 1,
+                "y": 1,
+                "z": 5
+            },
+            "category": 0,
+            "color": 13,
+            "direction": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 10,
+            "cubeSpawn": 8
+        },
+        {
+            "prefabName": "Spawner",
+            "gridPosition": {
+                "x": -1,
+                "y": 1,
+                "z": 5
+            },
+            "category": 0,
+            "color": 10,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 2,
+            "tickDelay": 10,
+            "cubeSpawn": 8
+        },
+        {
+            "prefabName": "Spawner",
+            "gridPosition": {
+                "x": -1,
+                "y": 1,
+                "z": 4
+            },
+            "category": 0,
+            "color": 14,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 6,
+            "tickDelay": 10,
+            "cubeSpawn": 8
+        },
+        {
+            "prefabName": "Target",
+            "gridPosition": {
+                "x": 3,
+                "y": -4,
+                "z": 10
+            },
+            "category": 0,
+            "color": 13,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Target",
+            "gridPosition": {
+                "x": 2,
+                "y": -4,
+                "z": 10
+            },
+            "category": 0,
+            "color": 10,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Target",
+            "gridPosition": {
+                "x": -2,
+                "y": -4,
+                "z": 10
+            },
+            "category": 0,
+            "color": 1,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Target",
+            "gridPosition": {
+                "x": -3,
+                "y": -4,
+                "z": 10
+            },
+            "category": 0,
+            "color": 14,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 0,
+                "y": 1,
+                "z": 4
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 0,
+                "y": 1,
+                "z": 5
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 1,
+                "y": 1,
+                "z": 6
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": -1,
+                "y": 1,
+                "z": 6
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": -1,
+                "y": 0,
+                "z": 8
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 1,
+                "y": 0,
+                "z": 8
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 2,
+                "y": -2,
+                "z": 9
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": -2,
+                "y": -2,
+                "z": 9
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": -3,
+                "y": -3,
+                "z": 8
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 3,
+                "y": -3,
+                "z": 8
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 0,
+                "y": 1,
+                "z": 7
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": -2,
+                "y": -1,
+                "z": 7
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 2,
+                "y": -1,
+                "z": 7
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 2,
+                "y": -1,
+                "z": 8
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": 1,
+                "y": -2,
+                "z": 9
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": -1,
+                "y": -2,
+                "z": 9
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Arrow",
+            "gridPosition": {
+                "x": -2,
+                "y": -1,
+                "z": 8
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Fractionator",
+            "gridPosition": {
+                "x": 0,
+                "y": 0,
+                "z": 8
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Fractionator",
+            "gridPosition": {
+                "x": 0,
+                "y": 1,
+                "z": 6
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Fractionator",
+            "gridPosition": {
+                "x": 1,
+                "y": 1,
+                "z": 7
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        },
+        {
+            "prefabName": "Fractionator",
+            "gridPosition": {
+                "x": -1,
+                "y": 1,
+                "z": 7
+            },
+            "category": 1,
+            "color": 0,
+            "direction": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "startTick": 0,
+            "tickDelay": 0,
+            "cubeSpawn": 0
+        }
+    ]
+}
